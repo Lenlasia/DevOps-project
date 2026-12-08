@@ -34,9 +34,7 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(title="ML Service", version=config.APP_VERSION, lifespan=lifespan)
-Instrumentator(excluded_handlers=["/metrics"]).instrument(app).expose(
-    app, include_in_schema=False
-)
+Instrumentator(excluded_handlers=["/metrics"]).instrument(app).expose(app, include_in_schema=False)
 
 
 @app.get("/health", response_model=HealthResponse)
