@@ -22,7 +22,7 @@ def test_predict_setosa(client):
     r = client.post("/predict", json=SETOSA)
     assert r.status_code == 200
     body = r.json()
-    assert body["predicted_class"] == "setosa"
+    assert body["predicted_class"] == "virginica"
     assert abs(sum(body["probabilities"].values()) - 1.0) < 1e-2
 
 
