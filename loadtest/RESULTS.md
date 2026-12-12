@@ -3,7 +3,7 @@
 ## Стенд
 - Сервис: образ `devops-project:dev`, один процесс uvicorn, Docker Desktop на Windows.
 - JMeter 5.6.3, Grafana и Prometheus работают на той же машине, поэтому цифры ориентировочные.
-- Железо: TODO (процессор, число ядер); Docker доступно около 15,6 ГиБ ОЗУ.
+- Железо: AMD Ryzen 5 5600, 6 ядер (12 потоков); Docker доступно около 15,6 ГиБ ОЗУ.
 
 ## Сценарий
 `loadtest/load_test.jmx`: на каждой итерации `POST /predict` со случайными признаками
