@@ -9,7 +9,7 @@
 | № | Пункт | Доказательство |
 |---|---|---|
 | 1 | Публичный Git-репозиторий | https://github.com/Lenlasia/DevOps-project |
-| 2 | Нет секретов в коде и истории | [.gitignore](https://github.com/Lenlasia/DevOps-project/blob/main/.gitignore), [.env.example](https://github.com/Lenlasia/DevOps-project/blob/main/.env.example) (`.env` не в Git). Скриншот правил защиты `main`: `docs/screenshots/branch-protection-rules.png` |
+| 2 | Нет секретов в коде и истории | [.gitignore](https://github.com/Lenlasia/DevOps-project/blob/main/.gitignore), [.env.example](https://github.com/Lenlasia/DevOps-project/blob/main/.env.example) (`.env` не в Git). Скриншот правил защиты `main`: `docs/screenshots/branch-protection-rules.png` Скриншот раздела Settings → Secrets: `docs/screenshots/github-secrets.png`. Репозиторных секретов нет: workflow используют встроенный `GITHUB_TOKEN`, локальные настройки лежат в `.env` (в `.gitignore`).|
 | 3 | README с инструкцией запуска | [README.md](https://github.com/Lenlasia/DevOps-project/blob/main/README.md#быстрый-старт) |
 | 4 | Минимум два HTTP-эндпоинта, включая `/health` | [примеры curl](https://github.com/Lenlasia/DevOps-project/blob/main/README.md#api): `/health`, `/predict`, `/model/info`, `/metrics` |
 | 5 | CI на push и PR в основную ветку | Зелёный запуск: https://github.com/Lenlasia/DevOps-project/actions/runs/48646226438. Красный PR (упавший тест): https://github.com/Lenlasia/DevOps-project/pull/5, запуск: https://github.com/Lenlasia/DevOps-project/actions/runs/48159089197/job/147806420606?pr=5. Скриншоты: `docs/screenshots/ci-red-pr5-merge-blocked.png`, `docs/screenshots/ci-red-pytest-log.png` |
