@@ -12,3 +12,5 @@ model/*
 !model/.gitkeep
 loadtest/results/
 *.jtl
+jmeter.log
+*.log
