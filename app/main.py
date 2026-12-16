@@ -33,7 +33,7 @@ async def lifespan(_: FastAPI):
     yield
 
 
-app = FastAPI(title="ML Service", version=config.APP_VERSION, lifespan=lifespan)
+app = FastAPI(title="ML Service (DevOps demo)", version=config.APP_VERSION, lifespan=lifespan)
 Instrumentator(excluded_handlers=["/metrics"]).instrument(app).expose(app, include_in_schema=False)
 
 
