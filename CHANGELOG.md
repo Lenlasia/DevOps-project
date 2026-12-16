@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-16
+### Changed
+- Заголовок сервиса в Swagger.
+
 ## [1.0.0] - 2026-12-10
 ### Added
 - REST-сервис над моделью Iris: `/health`, `/predict`, `/model/info`, `/metrics`.
